@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Hóa đơn #100006</title>
+  <style>
+    :root{--bg:#fff;--text:#0f172a;--muted:#64748b;--line:#e5e7eb;--card:#ffffff;}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--text);background:var(--bg)}
+    .wrap{max-width:980px;margin:0 auto;padding:24px}
+    .top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+    .brand{font-size:22px;font-weight:800;letter-spacing:.2px}
+    .small{color:var(--muted);font-size:13px;line-height:1.5}
+    .card{border:1px solid var(--line);background:var(--card);padding:18px}
+    .grid{display:grid;grid-template-columns:1.4fr .9fr;gap:16px;margin-top:16px}
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+    th{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+    .right{text-align:right}
+    .total{font-size:18px;font-weight:800}
+    .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    a.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 14px;border:1px solid var(--line);text-decoration:none;color:var(--text);font-weight:700}
+    a.primary{background:#111827;color:#fff;border-color:#111827}
+    .qr{width:180px;height:180px;border:1px solid var(--line);display:block}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div>
+      <div class="brand">AutoMart</div>
+      <div class="small">Hóa đơn: <b>#100006</b><br>Ngày: 2026-01-26 13:05:22</div>
+    </div>
+    <div class="small" style="text-align:right">
+      <b>Khách hàng</b><br>
+      ngtrhaithanh123<br>
+      098765432<br>
+      ngtrhaithanh123@gmail.com    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3 style="margin:0 0 10px 0">Chi tiết đơn hàng</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Sản phẩm</th>
+            <th class="right">Giá</th>
+            <th class="right">SL</th>
+            <th class="right">Thành tiền</th>
+          </tr>
+        </thead>
+        <tbody>
+                      <tr>
+              <td>Lexus NX 350h</td>
+              <td class="right">3.128.000.000đ</td>
+              <td class="right">1</td>
+              <td class="right">3.128.000.000đ</td>
+            </tr>
+                  </tbody>
+      </table>
+
+      <div style="display:flex;justify-content:flex-end;margin-top:12px">
+        <div style="min-width:320px">
+          <div style="display:flex;justify-content:space-between;padding:6px 0"><span class="small">Tạm tính</span><b>3.128.000.000đ</b></div>
+          <div style="display:flex;justify-content:space-between;padding:6px 0"><span class="small">Phí vận chuyển</span><b>0đ</b></div>
+          <div style="height:1px;background:var(--line);margin:8px 0"></div>
+          <div style="display:flex;justify-content:space-between;padding:6px 0"><span class="small">Tổng cộng</span><span class="total">3.128.050.000đ</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin:0 0 10px 0">Thanh toán (QR)</h3>
+      <div class="small" style="margin-bottom:10px">
+        Quét QR để thanh toán (chuyển khoản). Nội dung: <b>#100006</b>
+      </div>
+      <img class="qr" src="https://chart.googleapis.com/chart?chs=220x220&amp;cht=qr&amp;chl=http%3A%2F%2FHaiThanh_Web.test%2Finvoice%3Fid%3D6%26t%3D0f4192fe1121a2fcd87fe33b347c2d63c4ba93b5d77aec2d545de2efc9c50b24" alt="QR thanh toán">
+      <div class="small" style="margin-top:10px">
+        Trạng thái: <b>pending</b><br>
+        Thanh toán: <b></b>
+      </div>
+
+          </div>
+  </div>
+</div>
+</body>
+</html>
+    

@@ -1,0 +1,208 @@
+/*
+  Minimal / Square UI overrides
+  - Loaded AFTER style-common.css + auto-theme.css
+  - Goal: cleaner, more "pro" and less rounded
+*/
+
+:root{
+  --page-bg:#f6f7f9;
+  --surface:#ffffff;
+  --card:#ffffff;
+  --text:#111827;
+  --muted:rgba(17,24,39,.68);
+  --border:rgba(17,24,39,.12);
+  --shadow:none;
+  --radius:0px;
+}
+
+body{
+  background: var(--page-bg) !important;
+}
+
+/* Header: flat + square */
+.header{
+  background: #0b1220 !important;
+  box-shadow: none !important;
+  border-bottom: 1px solid rgba(255,255,255,.12) !important;
+  border-radius: 0 !important;
+}
+
+/* Links/buttons: square */
+.nav a,
+.drop-down,
+.search-box input,
+.search-box button,
+.btn,
+.dropdown-content,
+.sidebar,
+.news-item,
+.news-detail,
+.hero,
+.p-card,
+.p-actions .btn,
+.cart-wrap,
+.cart-table,
+.form-card{
+  border-radius: 0 !important;
+}
+
+.nav a,
+.drop-down{
+  border-radius: 0 !important;
+}
+
+.search-box input,
+.search-box button{
+  border-radius: 0 !important;
+}
+
+.dropdown-content{
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Containers/cards: remove heavy shadows */
+.sidebar,
+.news-item,
+.news-detail,
+.hero,
+.p-card{
+  box-shadow: none !important;
+}
+
+/* Hero -> tighter + flat */
+.hero{
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+}
+
+/* Product card hover: subtle */
+.p-card:hover{
+  transform: translateY(-2px) !important;
+  box-shadow: none !important;
+}
+
+/* Buttons */
+.btn{
+  padding: 10px 14px;
+  font-weight: 900;
+  border: 1px solid var(--border);
+}
+.btn-primary{
+  border-color: rgba(245,158,11,.65);
+}
+
+/* =========================
+   Banner slider (Home)
+   ========================= */
+
+.banner{
+  margin: 14px 0 18px;
+}
+
+.banner-slider{
+  position: relative;
+  overflow: hidden;
+  background: #0b1220;
+  border: 1px solid var(--border);
+}
+
+.banner-track{
+  display: flex;
+  width: 100%;
+  transition: transform .35s ease;
+}
+
+.banner-slide{
+  min-width: 100%;
+  aspect-ratio: 21 / 8;
+  background: rgba(255,255,255,.06);
+}
+
+.banner-slide img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-nav{
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255,255,255,.22);
+  background: rgba(0,0,0,.35);
+  color: #fff;
+  font-size: 22px;
+  font-weight: 900;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.banner-nav:hover{ background: rgba(0,0,0,.52); }
+.banner-nav.prev{ left: 10px; }
+.banner-nav.next{ right: 10px; }
+
+@media (max-width: 720px){
+  .banner-slide{ aspect-ratio: 16 / 9; }
+}
+
+
+/* Sidebar: make category module cleaner (not dark square) */
+/* Sidebar: make category module cleaner (not dark square) */
+.sidebar{
+  background: var(--surface) !important;
+  border-radius: 16px !important;
+  border: 1px solid var(--border) !important;
+  padding: 16px !important;
+}
+
+/* Category module */
+.mod-category h3{
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  letter-spacing: .2px;
+}
+
+.mod-category ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mod-category li a{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 14px; /* slightly rounded for better look */
+  color: var(--text);
+  text-decoration: none;
+  transition: transform .12s ease, border-color .12s ease, box-shadow .12s ease;
+}
+
+.mod-category li a:hover{
+  border-color: rgba(17,24,39,.22);
+  box-shadow: 0 8px 24px rgba(17,24,39,.06);
+  transform: translateY(-1px);
+}
+
+.mod-category li a:active{
+  transform: translateY(0);
+}
+
+/* Price module spacing (keep consistent) */
+.sidebar .price-wrap,
+.sidebar .mod-price{
+  margin-top: 14px;
+}
